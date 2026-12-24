@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SnapWake</string>
+    <string name="tab_alarms">Alarms</string>
+    <string name="tab_missions">Missions</string>
+    <string name="tab_settings">Settings</string>
+    <string name="anti_snooze_badge">ANTI-SNOOZE</string>
+    <string name="live_camera_only">LIVE CAMERA ONLY • GALLERY DISABLED</string>
+    <string name="alarm_channel_name">Active Alarms</string>
+    <string name="alarm_channel_desc">Full-screen ringing alarms that require a wake-up mission to dismiss.</string>
+    <string name="no_alarms_title">No alarms armed</string>
+    <string name="no_alarms_subtitle">Add an alarm and lock it behind a wake-up mission so you never oversleep again.</string>
+    <string name="action_add_alarm">New Alarm</string>
+    <string name="action_test_alarm">Test Alarm</string>
+    <string name="action_save_alarm">Save Alarm</string>
+    <string name="action_delete_alarm">Delete Alarm</string>
+    <string name="cd_toggle_alarm">Toggle alarm</string>
+    <string name="cd_edit_alarm">Edit alarm</string>
+    <string name="cd_delete_alarm">Delete alarm</string>
+    <string name="cd_test_alarm">Test alarm now</string>
+    <string name="cd_capture_photo">Capture live proof photo</string>
+    <string name="cd_switch_camera">Switch camera lens</string>
+    <string name="cd_flash_toggle">Toggle camera flash</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_sound">Preview alarm sound</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "SnapWake",
+  "description": "Dark-mode anti-snooze alarm clock with live camera photo proof and wake-up missions (math, captcha, and 3x3 memory challenge).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
